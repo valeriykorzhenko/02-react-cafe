@@ -16,11 +16,11 @@ export default function App() {
   const [votes, setVotes] = useState<Votes>(initialVotes);
 
   const handleVote = (type: VoteType) => {
-    setVotes(prev => ({
-      ...prev,
-      [type]: prev[type] + 1,
-    }));
-  };
+  setVotes((prev: Votes) => ({
+    ...prev,
+    [type]: prev[type] + 1,
+  }));
+};
 
   const resetVotes = () => {
     setVotes(initialVotes);
